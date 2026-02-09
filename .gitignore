@@ -1,0 +1,38 @@
+# Visual Studio / IDE files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+out/
+
+# ASP.NET Core runtime files
+appsettings.*.json          # optional: ignore environment-specific appsettings
+*.db                        # local databases
+*.log                       # log files
+
+# Rider / JetBrains IDE
+.idea/
+
+# Node modules (if you use frontend JS or Angular/React)
+node_modules/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Publish output
+publish/
+wwwroot/
+*.dll
+*.exe
+*.pdb
+
+# Others
+*.vsconfig
+*.DS_Store
